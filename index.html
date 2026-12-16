@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coletivo Papo Reto — Educação Sexual nas Escolas</title>
+  <title>Entre Nós — Educação Sexual e Cuidados nas Escolas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,22 +16,24 @@
 
   <!-- Faixa superior -->
   <div class="top-banner mono">
-    OFICINAS NAS ESCOLAS &bull; DE JOVEM PRA JOVEM &bull; INFORMAÇÃO SEM TABU
+    OFICINAS NAS ESCOLAS &bull; DE JOVEM PRA JOVEM &bull; INFORMAÇÃO E CUIDADO SEM TABU
   </div>
 
   <!-- Cabeçalho -->
   <header>
     <div class="container header-inner">
-      <a href="#" class="brand-lockup" aria-label="Coletivo Papo Reto">
-        <span class="brand-box display">COLETIVO<br />PAPO RETO</span>
-        <span class="brand-tag mono">MANO<br />RCTG</span>
+      <a href="#" class="brand-lockup" aria-label="Entre Nós — Página inicial">
+        <span class="brand-box display">ENTRE NÓS</span>
+        <span class="brand-tag mono">COLETIVO<br />ESCOLAR</span>
       </a>
 
       <nav class="nav-pills" aria-label="Navegação principal">
+        <a href="#organizacao">Nossa Organização</a>
         <a href="#oficinas">Oficinas</a>
-        <a href="#tiktok">Vídeos TikTok</a>
+        <a href="#cuidados">Cuidados</a>
         <a href="#ists">ISTs e Prevenção</a>
         <a href="#preservativos">Preservativos</a>
+        <a href="#duvidas">Dúvidas Anônimas</a>
       </nav>
     </div>
   </header>
@@ -44,13 +46,13 @@
           <h1>
             Saúde sexual de<br />
             <span class="txt-magenta">jovem pra jovem,</span><br />
-            sem enrolação e<br />
-            <span class="txt-green">sem preconceito.</span>
+            sem enrolação,<br />
+            <span class="txt-green">com cuidado e respeito.</span>
           </h1>
 
           <div class="hero-cta">
-            <a href="#oficinas" class="btn-pill btn-green">Ver oficinas nas escolas</a>
-            <a href="#preservativos" class="btn-pill btn-cyan">Passo a passo do preservativo</a>
+            <a href="#duvidas" class="btn-pill btn-green">Tirar dúvida anônima</a>
+            <a href="#preservativos" class="btn-pill btn-cyan">Guia interativo do preservativo</a>
           </div>
         </div>
 
@@ -60,10 +62,10 @@
             <span class="sparkle" aria-hidden="true">✦</span>
             <h2>MURAL DO PROJETO</h2>
             <ul class="mural-list">
-              <li>01. Portfólio vivo</li>
-              <li>02. Guias de ISTs</li>
-              <li>03. Uso de preservativo</li>
-              <li>04. Radar TikTok</li>
+              <li><a href="#organizacao">01. Quem somos e atuação</a></li>
+              <li><a href="#oficinas">02. Oficinas nas escolas</a></li>
+              <li><a href="#ists">03. Guias de ISTs e cuidados</a></li>
+              <li><a href="#duvidas">04. Dúvidas anônimas e apoio</a></li>
             </ul>
             <span class="venus-badge" aria-hidden="true">♀</span>
           </div>
@@ -71,31 +73,77 @@
       </div>
     </section>
 
-    <!-- Oficinas de jovem pra jovem -->
-    <section id="oficinas" class="dark-band">
+    <!-- Seção: Nossa Organização com abas interativas -->
+    <section id="organizacao" class="org-band">
       <div class="container">
-        <h2 class="section-title-green">Oficinas de jovem pra jovem</h2>
+        <div class="org-header">
+          <h2 class="section-title-green">Nossa organização: Entre Nós</h2>
+          <p class="org-lead">
+            Somos uma iniciativa educativa de jovem para jovem que leva informação clara, acolhedora e baseada em evidências para o ambiente escolar, abrindo espaço seguro para conversar sobre corpo, prevenção, consentimento e autocuidado.
+          </p>
+        </div>
 
-        <div class="grid-3">
-          <article class="oficina-card">
-            <span class="mini-sticker sticker-oficina-1 mono">OFICINA<br />T'NROADE</span>
+        <div class="org-tabs" role="tablist" aria-label="Pilares da organização Entre Nós">
+          <button type="button" class="org-tab is-active" role="tab" aria-selected="true" data-org-tab="missao">
+            Missão e linguagem
+          </button>
+          <button type="button" class="org-tab" role="tab" aria-selected="false" data-org-tab="atuacao">
+            Como atuamos nas escolas
+          </button>
+          <button type="button" class="org-tab" role="tab" aria-selected="false" data-org-tab="sigilo">
+            Sigilo e rede de apoio
+          </button>
+        </div>
+
+        <div class="org-panel" id="orgPanel" role="tabpanel">
+          <!-- Preenchido e atualizado via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Oficinas de jovem pra jovem com filtro e detalhe interativo -->
+    <section id="oficinas" class="soft-band">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <h2 class="section-title-green">Oficinas de jovem pra jovem</h2>
+            <p class="section-subtitle">Clique em uma oficina para ver o roteiro rápido ou filtre por formato.</p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filtrar oficinas">
+            <button type="button" class="filter-btn is-active" data-filter="todas">Todas</button>
+            <button type="button" class="filter-btn" data-filter="roda">Roda de conversa</button>
+            <button type="button" class="filter-btn" data-filter="pratica">Prática guiada</button>
+            <button type="button" class="filter-btn" data-filter="redes">Redes e info</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="oficinasGrid">
+          <article class="oficina-card is-selectable" tabindex="0" data-category="roda" data-oficina="01">
+            <span class="mini-sticker sticker-oficina-1 mono">OFICINA<br />RODA</span>
             <div>
               <div class="oficina-meta mono">OFICINA #01 &bull; ENSINO MÉDIO</div>
               <h3>Mito ou Verdade na Roda</h3>
+              <p class="card-desc">
+                Espaço anônimo para tirar dúvidas sobre corpo, consentimento, prazer e prevenção sem julgamento.
+              </p>
             </div>
             <div class="photo-strip">
               <div class="photo-slot">Roda de conversa</div>
               <div class="photo-slot">Cartões de dúvida</div>
               <div class="photo-slot">Turma participando</div>
             </div>
-            <span class="mini-sticker sticker-oficina-1-bottom mono">MITO OU VERDADE</span>
+            <span class="mini-sticker sticker-oficina-1-bottom mono">VER ROTEIRO</span>
           </article>
 
-          <article class="oficina-card">
-            <span class="mini-sticker sticker-oficina-2 mono">OFTECIA<br />MASZA</span>
+          <article class="oficina-card is-selectable" tabindex="0" data-category="pratica" data-oficina="02">
+            <span class="mini-sticker sticker-oficina-2 mono">OFICINA<br />PRÁTICA</span>
             <div>
               <div class="oficina-meta mono">OFICINA #02 &bull; PRÁTICA</div>
               <h3>Mão na Massa e Prevenção</h3>
+              <p class="card-desc">
+                Prática guiada com modelos anatômicos, abertura segura da embalagem, uso de lubrificante e descarte correto.
+              </p>
             </div>
             <div class="photo-strip">
               <div class="photo-slot">Demonstração</div>
@@ -104,11 +152,14 @@
             </div>
           </article>
 
-          <article class="oficina-card">
+          <article class="oficina-card is-selectable" tabindex="0" data-category="redes" data-oficina="03">
             <span class="mini-sticker sticker-oficina-3 mono">REDES &bull; INFO</span>
             <div>
               <div class="oficina-meta mono">OFICINA #03 &bull; REDES E SAÚDE</div>
               <h3>Desmontando Boatos da Internet</h3>
+              <p class="card-desc">
+                Como checar promessas milagrosas, notícias falsas sobre saúde sexual e encontrar fontes confiáveis.
+              </p>
             </div>
             <div class="photo-strip">
               <div class="photo-slot">Análise de vídeos</div>
@@ -117,60 +168,44 @@
             </div>
           </article>
         </div>
+
+        <div class="oficina-inspector" id="oficinaInspector" aria-live="polite">
+          <!-- Detalhe da oficina selecionada -->
+        </div>
       </div>
     </section>
 
-    <!-- Direto do TikTok -->
-    <section id="tiktok" class="dark-band">
-      <div class="container tiktok-layout">
-        <div class="tiktok-intro">
-          <h2>
-            Direto do <span class="txt-green">TikTok</span>:<br />
-            papo rápido sobre<br />
-            ISTs
-          </h2>
-          <div class="tiktok-doodles" aria-hidden="true">
-            <span>&rarr;</span>
-            <span>✳</span>
-            <span>♪</span>
-          </div>
-        </div>
+    <!-- Seção: Cuidados e Bem-Estar -->
+    <section id="cuidados" class="care-band">
+      <div class="container">
+        <h2 class="light-heading">Cuidados essenciais no dia a dia e nas relações</h2>
 
-        <div class="tiktok-cards">
-          <article class="tiktok-card tiktok-card--1">
-            <span class="tiktok-badge badge-star" aria-hidden="true">★</span>
-            <div class="tiktok-play-wrap">
-              <a href="#" class="tiktok-play-btn" aria-label="Reproduzir vídeo sobre IST sem sintoma">▶</a>
-            </div>
-            <div class="tiktok-caption">
-              <h3>IST sem sintoma também transmite?</h3>
-              <span class="tiktok-handle">@criador_saude</span>
-              <a href="#" class="tiktok-cta">▶ Assistir no TikTok</a>
-            </div>
+        <div class="grid-3">
+          <article class="care-card">
+            <h3>Consentimento e Escuta</h3>
+            <ul>
+              <li>Consentimento é livre, claro, contínuo e pode mudar a qualquer momento.</li>
+              <li>Silêncio, pressão ou medo não substituem um "sim" genuíno.</li>
+              <li>Conversar sobre limites antes fortalece o respeito mútuo.</li>
+            </ul>
           </article>
 
-          <article class="tiktok-card tiktok-card--2">
-            <span class="tiktok-badge badge-burst" aria-hidden="true">✺</span>
-            <div class="tiktok-play-wrap">
-              <a href="#" class="tiktok-play-btn" aria-label="Reproduzir vídeo sobre erros com camisinha">▶</a>
-            </div>
-            <div class="tiktok-caption">
-              <h3>3 erros que fazem a camisinha estourar</h3>
-              <span class="tiktok-handle">@criador_saude</span>
-              <a href="#" class="tiktok-cta">▶ Assistir no TikTok</a>
-            </div>
+          <article class="care-card">
+            <h3>Higiene e Autocuidado Íntimo</h3>
+            <ul>
+              <li>Lave a região genital externa com água e sabonete suave, sem excessos.</li>
+              <li>Evite duchas internas e produtos perfumados que alteram a proteção natural.</li>
+              <li>Prefira roupas íntimas de algodão e troque roupas molhadas após treino ou banho.</li>
+            </ul>
           </article>
 
-          <article class="tiktok-card tiktok-card--3">
-            <span class="tiktok-badge badge-star" aria-hidden="true">★</span>
-            <div class="tiktok-play-wrap">
-              <a href="#" class="tiktok-play-btn" aria-label="Reproduzir vídeo sobre prevenção combinada">▶</a>
-            </div>
-            <div class="tiktok-caption">
-              <h3>Prevenção combinada em 45 segundos</h3>
-              <span class="tiktok-handle">@criador_saude</span>
-              <a href="#" class="tiktok-cta">▶ Assistir no TikTok</a>
-            </div>
+          <article class="care-card">
+            <h3>Apoio, Sigilo e Quando Buscar Ajuda</h3>
+            <ul>
+              <li>Dor, ardência, corrimento diferente, feridas ou dúvidas merecem avaliação profissional.</li>
+              <li>Unidades básicas de saúde oferecem acolhimento, testes rápidos e orientações sigilosas.</li>
+              <li>Em situações de violência ou constrangimento, procure profissionais de confiança ou canais de apoio.</li>
+            </ul>
           </article>
         </div>
       </div>
@@ -188,62 +223,189 @@
               <ul>
                 <li>Protegem contra a maioria das ISTs e gravidez não planejada.</li>
                 <li>Disponíveis gratuitamente em unidades de saúde e escolas.</li>
-                <li>Nunca use dois preservativos juntos.</li>
+                <li>Use lubrificante à base d'água ou silicone e nunca sobreponha dois preservativos.</li>
               </ul>
             </article>
 
             <article class="ist-card">
               <h3>Vacinação e Teste Rápido</h3>
               <ul>
-                <li>Vacinas como HPV e Hepatite B ajudam na prevenção.</li>
-                <li>Testes rápidos são gratuitos, sigilosos e rápidos.</li>
-                <li>Testar regularmente faz parte do cuidado.</li>
+                <li>Vacinas como HPV e Hepatite B integram a prevenção de rotina.</li>
+                <li>Testes rápidos de HIV, sífilis e hepatites são gratuitos, sigilosos e rápidos.</li>
+                <li>Fazer testagem após exposição ou com regularidade ajuda no cuidado precoce.</li>
               </ul>
             </article>
 
             <article class="ist-card">
               <h3>PEP, PrEP e Tratamento</h3>
               <ul>
-                <li>PEP e PrEP integram a prevenção combinada.</li>
-                <li>Muitas ISTs têm cura e o tratamento adequado controla infecções.</li>
-                <li>Informação sem julgamento facilita buscar ajuda.</li>
+                <li>PrEP atua antes da exposição e PEP deve ser iniciada o quanto antes (até 72h).</li>
+                <li>Muitas ISTs têm cura e o acompanhamento adequado controla infecções crônicas.</li>
+                <li>Seguir o tratamento até o fim e orientar parcerias evita reinfecção.</li>
               </ul>
             </article>
           </div>
         </div>
 
         <div id="preservativos" class="light-block">
-          <h2 class="light-heading">Como usar o preservativo do jeito certo</h2>
+          <div class="section-top-bar">
+            <h2 class="light-heading">Como usar o preservativo do jeito certo</h2>
+            <div class="step-controls">
+              <button type="button" class="mini-btn" id="prevStepBtn">← Anterior</button>
+              <button type="button" class="mini-btn" id="nextStepBtn">Próximo →</button>
+            </div>
+          </div>
 
-          <div class="steps-row">
-            <div class="step-box">
+          <div class="steps-row" id="stepsRow">
+            <button type="button" class="step-box is-active" data-step="0">
               <div class="step-number">01</div>
-              <p>Confira validade e embalagem</p>
-            </div>
+              <p>Confira validade, selo e bolha de ar na embalagem</p>
+            </button>
 
-            <div class="step-box">
+            <button type="button" class="step-box" data-step="1">
               <div class="step-number">02</div>
-              <p>Abra só com os dedos</p>
-            </div>
+              <p>Abra só com os dedos, sem dentes, unhas ou tesoura</p>
+            </button>
 
-            <div class="step-box">
+            <button type="button" class="step-box" data-step="2">
               <div class="step-number">03</div>
-              <p>Aperte a ponta antes de desenrolar</p>
-            </div>
+              <p>Aperte a ponta antes de desenrolar para tirar o ar</p>
+            </button>
 
-            <div class="step-box">
+            <button type="button" class="step-box" data-step="3">
               <div class="step-number">04</div>
-              <p>Desenrole até a base</p>
-            </div>
+              <p>Desenrole até a base antes de qualquer contato genital</p>
+            </button>
 
-            <div class="step-box">
+            <button type="button" class="step-box" data-step="4">
               <div class="step-number">05</div>
-              <p>Use lubrificante compatível</p>
-            </div>
+              <p>Use lubrificante compatível para reduzir o atrito</p>
+            </button>
 
-            <div class="step-box">
+            <button type="button" class="step-box" data-step="5">
               <div class="step-number">06</div>
-              <p>Retire e descarte no lixo</p>
+              <p>Retire com cuidado antes de perder a firmeza e descarte no lixo</p>
+            </button>
+          </div>
+
+          <div class="step-detail-box" id="stepDetailBox" aria-live="polite">
+            <!-- Detalhe dinâmico da etapa -->
+          </div>
+        </div>
+
+        <!-- Perguntas e Respostas Anônimas -->
+        <div id="duvidas" class="light-block">
+          <h2 class="light-heading">Perguntas e respostas anônimas</h2>
+
+          <div class="qa-layout">
+            <form class="qa-form-card" id="anonQaForm" novalidate>
+              <div class="qa-badge-row">
+                <span class="qa-chip mono">100% ANÔNIMO &bull; SEM NOME</span>
+                <span class="qa-note">Você só informa o canal para receber a resposta.</span>
+              </div>
+
+              <div class="qa-field">
+                <label for="qaTema">Tema da dúvida</label>
+                <select id="qaTema" name="tema">
+                  <option value="Prevenção e ISTs">Prevenção e ISTs</option>
+                  <option value="Uso de preservativo">Uso de preservativo</option>
+                  <option value="Corpo, higiene e cuidados">Corpo, higiene e cuidados</option>
+                  <option value="Consentimento e relações">Consentimento e relações</option>
+                  <option value="Testes, PEP, PrEP ou apoio">Testes, PEP, PrEP ou apoio</option>
+                </select>
+              </div>
+
+              <div class="qa-field">
+                <label for="qaPergunta">Sua pergunta</label>
+                <textarea
+                  id="qaPergunta"
+                  name="pergunta"
+                  rows="4"
+                  placeholder="Escreva sua dúvida sem colocar nome completo, RG ou dados pessoais..."
+                  required
+                ></textarea>
+              </div>
+
+              <fieldset class="qa-channel-group">
+                <legend>Onde você quer receber a resposta?</legend>
+                <div class="qa-channel-options">
+                  <label class="qa-radio-pill">
+                    <input type="radio" name="canal" value="email" checked />
+                    <span>E-mail</span>
+                  </label>
+                  <label class="qa-radio-pill">
+                    <input type="radio" name="canal" value="numero" />
+                    <span>Número / WhatsApp</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="qa-field" id="contatoEmailBox">
+                <label for="qaEmail">Seu e-mail para resposta</label>
+                <input
+                  type="email"
+                  id="qaEmail"
+                  name="email"
+                  placeholder="exemplo@dominio.com (pode ser um e-mail secundário)"
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="qa-field is-hidden" id="contatoNumeroBox">
+                <label for="qaNumero">Seu número com DDD (WhatsApp ou SMS)</label>
+                <input
+                  type="tel"
+                  id="qaNumero"
+                  name="numero"
+                  placeholder="(11) 99999-9999"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <label class="qa-checkbox">
+                <input type="checkbox" id="qaSigilo" required />
+                <span>Entendo que o envio é anônimo e meu contato será usado apenas para responder esta dúvida.</span>
+              </label>
+
+              <button type="submit" class="btn-pill btn-green qa-submit">Enviar pergunta com sigilo</button>
+
+              <p class="qa-feedback" id="qaFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="qa-faq-column">
+              <div class="qa-faq-header">
+                <h3>Respostas rápidas mais frequentes</h3>
+                <p>Dúvidas anônimas recorrentes respondidas de forma direta.</p>
+              </div>
+
+              <div class="qa-faq-list">
+                <details class="qa-item" open>
+                  <summary>Posso pedir teste rápido ou orientações sem precisar do nome dos meus pais?</summary>
+                  <p>
+                    Em muitos serviços públicos de saúde, adolescentes e jovens podem buscar acolhimento, orientações sobre prevenção e testagem com sigilo profissional; consulte a unidade de saúde mais próxima ou a equipe de apoio da escola.
+                  </p>
+                </details>
+
+                <details class="qa-item">
+                  <summary>Se eu errar ao colocar o preservativo, o que fazer?</summary>
+                  <p>
+                    Pare na hora, descarte o preservativo usado no lixo e comece de novo com um preservativo novo antes de manter ou retomar o contato.
+                  </p>
+                </details>
+
+                <details class="qa-item">
+                  <summary>Como funciona o envio anônimo por e-mail ou número?</summary>
+                  <p>
+                    Você não precisa preencher nome ou turma. Ao enviar, a dúvida entra na fila de resposta pela equipe do Entre Nós, que envia a orientação pelo canal escolhido (e-mail ou número com DDD).
+                  </p>
+                </details>
+              </div>
+
+              <div class="qa-session-log" id="qaSessionLog" aria-live="polite">
+                <div class="qa-log-title mono">ENVIO NESTA SESSÃO</div>
+                <p class="qa-log-empty" id="qaLogEmpty">Nenhuma pergunta enviada nesta sessão ainda.</p>
+                <ul class="qa-log-list" id="qaLogList"></ul>
+              </div>
             </div>
           </div>
         </div>
@@ -252,8 +414,316 @@
   </main>
 
   <footer class="mono">
-    COLETIVO PAPO RETO &bull; EDUCAÇÃO SEXUAL NAS ESCOLAS
+    ENTRE NÓS &bull; EDUCAÇÃO SEXUAL E CUIDADOS NAS ESCOLAS
   </footer>
+
+  <script>
+    (function () {
+      /* 1. Abas da organização */
+      const orgData = {
+        missao: {
+          badge: 'MISSÃO & LINGUAGEM',
+          titulo: 'Informação acessível, acolhedora e sem julgamento',
+          texto:
+            'Traduzimos temas de saúde sexual e reprodutiva para uma linguagem direta e próxima da realidade estudantil, combatendo boatos e estigmas que afastam os jovens do cuidado.',
+          pontos: [
+            'Explicações claras sem termos difíceis ou tom moralista.',
+            'Foco em prevenção combinada, consentimento e autocuidado.',
+            'Respeito às diferentes vivências, ritmos e dúvidas de cada turma.'
+          ]
+        },
+        atuacao: {
+          badge: 'ATUAÇÃO NAS ESCOLAS',
+          titulo: 'Rodas participativas, dinâmicas e escuta ativa',
+          texto:
+            'Realizamos oficinas em parceria com escolas e equipes pedagógicas, combinando cartões anônimos de dúvidas, práticas com modelos e leitura crítica de conteúdos.',
+          pontos: [
+            'Perguntas anônimas em papel ou formulário para reduzir vergonha.',
+            'Demonstração prática de uso e descarte de preservativos.',
+            'Encaminhamento informativo para serviços de saúde da rede pública.'
+          ]
+        },
+        sigilo: {
+          badge: 'SIGILO & REDE DE APOIO',
+          titulo: 'Anonimato no envio e orientação segura',
+          texto:
+            'Garantimos anonimato nas perguntas enviadas pelo site e orientamos estudantes sobre quando e onde buscar acolhimento sigiloso, testagem e atendimento profissional.',
+          pontos: [
+            'Sem exigência de nome completo, série ou documento no formulário.',
+            'Canal de retorno escolhido por você: e-mail ou número com DDD.',
+            'Indicação clara de sinais que pedem avaliação de saúde ou apoio.'
+          ]
+        }
+      };
+
+      const orgTabs = document.querySelectorAll('[data-org-tab]');
+      const orgPanel = document.getElementById('orgPanel');
+
+      function renderOrgTab(key) {
+        const item = orgData[key] || orgData.missao;
+        orgTabs.forEach((btn) => {
+          const active = btn.dataset.orgTab === key;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+
+        orgPanel.innerHTML = `
+          <div class="org-panel-inner">
+            <span class="org-tag mono">${item.badge}</span>
+            <h3>${item.titulo}</h3>
+            <p>${item.texto}</p>
+            <ul class="org-panel-list">
+              ${item.pontos.map((p) => `<li>${p}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      orgTabs.forEach((btn) => {
+        btn.addEventListener('click', () => renderOrgTab(btn.dataset.orgTab));
+      });
+      renderOrgTab('missao');
+
+      /* 2. Filtro e inspetor de oficinas */
+      const oficinasData = {
+        '01': {
+          titulo: 'Oficina #01 — Mito ou Verdade na Roda',
+          duracao: 'Duração sugerida: 50 min',
+          resumo: 'Cartões anônimos levantam dúvidas reais da turma e abrem diálogo mediado com regras de respeito.',
+          dica: 'Dica prática: comece recolhendo os cartões por escrito para que ninguém precise se expor em voz alta.'
+        },
+        '02': {
+          titulo: 'Oficina #02 — Mão na Massa e Prevenção',
+          duracao: 'Duração sugerida: 45 a 60 min',
+          resumo: 'Simulação passo a passo da abertura do envelope, remoção do ar da ponta, lubrificação e descarte.',
+          dica: 'Dica prática: treinar antes reduz falhas como rasgar a embalagem ou esquecer de apertar a ponta.'
+        },
+        '03': {
+          titulo: 'Oficina #03 — Desmontando Boatos da Internet',
+          duracao: 'Duração sugerida: 50 min',
+          resumo: 'Análise coletiva de mitos comuns em redes sociais sobre prevenção, exames e cuidados íntimos.',
+          dica: 'Dica prática: pergunte sempre quem publicou, qual a intenção e se há respaldo em fontes de saúde.'
+        }
+      };
+
+      const filterBtns = document.querySelectorAll('[data-filter]');
+      const oficinaCards = document.querySelectorAll('.oficina-card');
+      const oficinaInspector = document.getElementById('oficinaInspector');
+
+      function mostrarDetalheOficina(id) {
+        const info = oficinasData[id];
+        if (!info) return;
+        oficinaCards.forEach((card) => {
+          card.classList.toggle('is-selected', card.dataset.oficina === id);
+        });
+        oficinaInspector.innerHTML = `
+          <div class="inspector-top">
+            <strong>${info.titulo}</strong>
+            <span class="inspector-badge mono">${info.duracao}</span>
+          </div>
+          <p>${info.resumo}</p>
+          <p class="inspector-tip">${info.dica}</p>
+        `;
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filtro = btn.dataset.filter;
+          filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+          oficinaCards.forEach((card) => {
+            const match = filtro === 'todas' || card.dataset.category === filtro;
+            card.classList.toggle('is-filtered-out', !match);
+          });
+        });
+      });
+
+      oficinaCards.forEach((card) => {
+        card.addEventListener('click', () => mostrarDetalheOficina(card.dataset.oficina));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            mostrarDetalheOficina(card.dataset.oficina);
+          }
+        });
+      });
+      mostrarDetalheOficina('01');
+
+      /* 3. Guia interativo passo a passo do preservativo */
+      const passosInfo = [
+        {
+          titulo: 'Passo 01 — Validade e integridade',
+          detalhe: 'Veja se a embalagem está dentro do prazo de validade e se há resistência ao apertar suavemente a bolha de ar interna.',
+          atencao: 'Evite preservativos guardados em carteira exposta a calor excessivo ou atrito constante.'
+        },
+        {
+          titulo: 'Passo 02 — Abertura segura',
+          detalhe: 'Empurre o preservativo para o lado dentro do envelope e rasgue com a ponta dos dedos.',
+          atencao: 'Dentes, unhas compridas, tesouras ou estiletes podem fazer microfuros invisíveis.'
+        },
+        {
+          titulo: 'Passo 03 — Tirar o ar da ponta',
+          detalhe: 'Segure o reservatório na ponta com o polegar e o indicador antes de encostar e desenrolar.',
+          atencao: 'Deixar ar acumulado na ponta aumenta o risco de rompimento durante o uso.'
+        },
+        {
+          titulo: 'Passo 04 — Desenrolar até a base',
+          detalhe: 'Coloque antes de qualquer contato genital e desenrole até a base.',
+          atencao: 'Se perceber que colocou do avesso, descarte e pegue uma unidade nova.'
+        },
+        {
+          titulo: 'Passo 05 — Lubrificação compatível',
+          detalhe: 'Aplique lubrificante à base d’água ou silicone para diminuir o atrito e aumentar o conforto.',
+          atencao: 'Evite óleos caseiros, vaselina ou cremes corporais comuns, pois podem danificar o látex.'
+        },
+        {
+          titulo: 'Passo 06 — Retirada e descarte',
+          detalhe: 'Retire segurando a base antes que o pênis perca a firmeza, dê um nó se quiser e jogue no lixo.',
+          atencao: 'Não jogue no vaso sanitário para evitar entupimento.'
+        }
+      ];
+
+      const stepBoxes = document.querySelectorAll('.step-box');
+      const stepDetailBox = document.getElementById('stepDetailBox');
+      const prevStepBtn = document.getElementById('prevStepBtn');
+      const nextStepBtn = document.getElementById('nextStepBtn');
+      let passoAtual = 0;
+
+      function renderPasso(index) {
+        passoAtual = (index + passosInfo.length) % passosInfo.length;
+        stepBoxes.forEach((box, idx) => {
+          box.classList.toggle('is-active', idx === passoAtual);
+        });
+        const p = passosInfo[passoAtual];
+        stepDetailBox.innerHTML = `
+          <div class="step-detail-head">
+            <h3>${p.titulo}</h3>
+            <span class="step-counter mono">ETAPA ${passoAtual + 1} DE ${passosInfo.length}</span>
+          </div>
+          <p>${p.detalhe}</p>
+          <p class="step-alert"><strong>Atenção:</strong> ${p.atencao}</p>
+        `;
+      }
+
+      stepBoxes.forEach((box) => {
+        box.addEventListener('click', () => renderPasso(Number(box.dataset.step)));
+      });
+      prevStepBtn.addEventListener('click', () => renderPasso(passoAtual - 1));
+      nextStepBtn.addEventListener('click', () => renderPasso(passoAtual + 1));
+      renderPasso(0);
+
+      /* 4. Formulário anônimo com protocolo e registro local da sessão */
+      const form = document.getElementById('anonQaForm');
+      if (!form) return;
+
+      const canalInputs = form.querySelectorAll('input[name="canal"]');
+      const emailBox = document.getElementById('contatoEmailBox');
+      const numeroBox = document.getElementById('contatoNumeroBox');
+      const emailInput = document.getElementById('qaEmail');
+      const numeroInput = document.getElementById('qaNumero');
+      const perguntaInput = document.getElementById('qaPergunta');
+      const temaInput = document.getElementById('qaTema');
+      const sigiloInput = document.getElementById('qaSigilo');
+      const feedback = document.getElementById('qaFeedback');
+      const logList = document.getElementById('qaLogList');
+      const logEmpty = document.getElementById('qaLogEmpty');
+
+      function getCanalSelecionado() {
+        const checked = form.querySelector('input[name="canal"]:checked');
+        return checked ? checked.value : 'email';
+      }
+
+      function atualizarCanal() {
+        const canal = getCanalSelecionado();
+        const isEmail = canal === 'email';
+        emailBox.classList.toggle('is-hidden', !isEmail);
+        numeroBox.classList.toggle('is-hidden', isEmail);
+        emailInput.required = isEmail;
+        numeroInput.required = !isEmail;
+        feedback.textContent = '';
+        feedback.className = 'qa-feedback';
+      }
+
+      function mascararDestino(canal, valor) {
+        if (canal === 'email') {
+          const [user, domain] = valor.split('@');
+          if (!user || !domain) return valor;
+          const prefix = user.slice(0, 2);
+          return `${prefix}***@${domain}`;
+        }
+        const digitos = valor.replace(/\D/g, '');
+        const ultimos = digitos.slice(-4);
+        return `(••) •••••-${ultimos}`;
+      }
+
+      canalInputs.forEach((radio) => {
+        radio.addEventListener('change', atualizarCanal);
+      });
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const pergunta = perguntaInput.value.trim();
+        const canal = getCanalSelecionado();
+        const destino = canal === 'email' ? emailInput.value.trim() : numeroInput.value.trim();
+        const tema = temaInput.value;
+
+        feedback.className = 'qa-feedback';
+
+        if (!pergunta) {
+          feedback.textContent = 'Escreva a sua pergunta antes de enviar.';
+          feedback.classList.add('is-error');
+          perguntaInput.focus();
+          return;
+        }
+
+        if (canal === 'email') {
+          const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(destino);
+          if (!emailValido) {
+            feedback.textContent = 'Informe um endereço de e-mail válido para receber a resposta.';
+            feedback.classList.add('is-error');
+            emailInput.focus();
+            return;
+          }
+        } else {
+          const digitos = destino.replace(/\D/g, '');
+          if (digitos.length < 10) {
+            feedback.textContent = 'Informe um número com DDD válido (ex.: 11999999999).';
+            feedback.classList.add('is-error');
+            numeroInput.focus();
+            return;
+          }
+        }
+
+        if (!sigiloInput.checked) {
+          feedback.textContent = 'Marque a confirmação de sigilo para enviar sua dúvida.';
+          feedback.classList.add('is-error');
+          sigiloInput.focus();
+          return;
+        }
+
+        const protocolo = 'EN-' + Math.floor(100000 + Math.random() * 900000);
+        const destinoMascarado = mascararDestino(canal, destino);
+        const canalNome = canal === 'email' ? 'E-mail' : 'Número';
+
+        feedback.textContent = `Dúvida registrada (${protocolo}) em "${tema}". Resposta prevista por ${canalNome}: ${destinoMascarado}.`;
+        feedback.classList.add('is-success');
+
+        logEmpty.style.display = 'none';
+        const li = document.createElement('li');
+        li.className = 'qa-log-item';
+        li.innerHTML = `
+          <span class="mono qa-log-code">${protocolo} &bull; ${tema}</span>
+          <p>${pergunta.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>
+          <small>Retorno: ${canalNome} (${destinoMascarado})</small>
+        `;
+        logList.prepend(li);
+
+        form.reset();
+        atualizarCanal();
+      });
+
+      atualizarCanal();
+    })();
+  </script>
 
 </body>
 </html>
