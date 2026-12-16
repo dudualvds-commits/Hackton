@@ -1,0 +1,646 @@
+*:root {
+  --bg-dark: #101216;
+  --bg-dark-elevated: #171a20;
+  --bg-dark-card: #1c2028;
+  --bg-light: #f3f5f8;
+  --surface-light: #ffffff;
+  --ink: #0f1115;
+  --text-light: #f5f7fa;
+  --text-muted: #b3bac7;
+  --green: #2ceaa3;
+  --magenta: #ff4d8d;
+  --cyan: #00d2ff;
+  --yellow: #ffd13b;
+  --border-dark: rgba(255, 255, 255, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.5;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+h1, h2, h3, .display {
+  font-family: 'Space Grotesk', sans-serif;
+  line-height: 1.08;
+}
+
+.mono {
+  font-family: 'Space Mono', monospace;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+/* 1. Faixa superior amarela */
+.top-banner {
+  background: var(--yellow);
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+  padding: 9px 14px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+/* 2. Cabeçalho */
+header {
+  background: rgba(16, 18, 22, 0.95);
+  border-bottom: 1.5px solid var(--border-dark);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.brand-box {
+  background: var(--bg-dark-card);
+  color: var(--text-light);
+  border: 2px solid var(--text-light);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 800;
+  font-size: 0.92rem;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.brand-tag {
+  background: var(--magenta);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  padding: 4px 7px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.1;
+  transform: rotate(8deg);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.nav-pills {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-pills a {
+  text-decoration: none;
+  color: var(--text-light);
+  background: var(--bg-dark-card);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: transform 0.12s ease, background 0.12s ease, color 0.12s ease;
+}
+
+.nav-pills a:hover {
+  background: var(--green);
+  color: var(--ink);
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+
+/* 3. Hero */
+.hero {
+  padding: 58px 0 64px;
+  border-bottom: 1.5px solid var(--border-dark);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+}
+
+.txt-magenta {
+  color: var(--magenta);
+}
+
+.txt-green {
+  color: var(--green);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-pill {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 11px 18px;
+  border-radius: 10px;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+
+.btn-pill:hover {
+  transform: translate(-2px, -2px);
+}
+
+.btn-green {
+  background: var(--green);
+}
+
+.btn-cyan {
+  background: var(--cyan);
+}
+
+/* Cartão Mural do Projeto */
+.mural-wrapper {
+  position: relative;
+  max-width: 340px;
+  margin-left: auto;
+  width: 100%;
+}
+
+.mural-sticker {
+  position: absolute;
+  top: -14px;
+  right: -12px;
+  z-index: 3;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.15;
+  transform: rotate(7deg);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.mural-card {
+  background: linear-gradient(160deg, #212630 0%, #161920 100%);
+  border: 2px solid rgba(255, 255, 255, 0.24);
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow: 6px 6px 0 var(--ink);
+  position: relative;
+}
+
+.sparkle {
+  position: absolute;
+  top: -12px;
+  left: -10px;
+  color: var(--yellow);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.mural-card h2 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  max-width: 12ch;
+}
+
+.mural-list {
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.mural-list li:nth-child(1) { color: var(--green); }
+.mural-list li:nth-child(2) { color: var(--magenta); }
+.mural-list li:nth-child(3) { color: var(--cyan); }
+.mural-list li:nth-child(4) { color: var(--yellow); }
+
+.venus-badge {
+  position: absolute;
+  bottom: -14px;
+  right: -10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-dark-card);
+  border: 2px solid var(--magenta);
+  color: var(--magenta);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* Seções escuras */
+.dark-band {
+  padding: 52px 0;
+  background: rgba(20, 23, 30, 0.72);
+  border-bottom: 1.5px solid var(--border-dark);
+}
+
+.section-title-green {
+  color: var(--green);
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Cards de Oficinas */
+.oficina-card {
+  background: var(--bg-light);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 5px 5px 0 var(--ink);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.oficina-meta {
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: #4a5160;
+  letter-spacing: 0.03em;
+  margin-bottom: 6px;
+}
+
+.oficina-card h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  max-width: 16ch;
+}
+
+.mini-sticker {
+  position: absolute;
+  font-size: 0.62rem;
+  font-weight: 700;
+  border: 1.8px solid var(--ink);
+  border-radius: 6px;
+  padding: 3px 6px;
+  line-height: 1.1;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.sticker-oficina-1 {
+  top: 10px;
+  right: 10px;
+  background: var(--yellow);
+  transform: rotate(7deg);
+}
+
+.sticker-oficina-2 {
+  top: -10px;
+  right: 16px;
+  background: var(--yellow);
+  transform: rotate(-4deg);
+}
+
+.sticker-oficina-3 {
+  top: 8px;
+  right: 10px;
+  background: var(--green);
+  transform: rotate(4deg);
+}
+
+.sticker-oficina-1-bottom {
+  bottom: 10px;
+  right: 10px;
+  top: auto;
+  background: var(--cyan);
+  transform: rotate(-5deg);
+}
+
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.photo-slot {
+  aspect-ratio: 4 / 3;
+  border-radius: 7px;
+  border: 1.8px solid var(--ink);
+  overflow: hidden;
+  background: #dce1ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-align: center;
+  padding: 4px;
+}
+
+.photo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Seção Direto do TikTok */
+.tiktok-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.65fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.tiktok-intro h2 {
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 14px;
+}
+
+.tiktok-intro .txt-green {
+  color: var(--green);
+}
+
+.tiktok-doodles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.tiktok-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.tiktok-card {
+  border-radius: 16px;
+  border: 2.5px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 16px;
+  min-height: 265px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  color: var(--ink);
+}
+
+.tiktok-card--1 {
+  background: linear-gradient(155deg, #6f7bf7 0%, #c85a9e 58%, #e88b5a 100%);
+}
+
+.tiktok-card--2 {
+  background: linear-gradient(155deg, #f4728c 0%, #f59b63 55%, #f6c453 100%);
+}
+
+.tiktok-card--3 {
+  background: linear-gradient(155deg, #25b8d8 0%, #39cfa8 55%, #8ee077 100%);
+}
+
+.tiktok-badge {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 2px solid var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.badge-star {
+  background: var(--yellow);
+  transform: rotate(8deg);
+}
+
+.badge-burst {
+  background: var(--cyan);
+  transform: rotate(-6deg);
+}
+
+.tiktok-play-wrap {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 14px 0 8px;
+}
+
+.tiktok-play-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(16, 18, 22, 0.78);
+  color: var(--text-light);
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  display: grid;
+  place-items: center;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.tiktok-caption h3 {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text-light);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  margin-bottom: 6px;
+  line-height: 1.22;
+}
+
+.tiktok-handle {
+  display: inline-block;
+  background: rgba(16, 18, 22, 0.72);
+  color: var(--text-light);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.tiktok-cta {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: var(--surface-light);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* 4. Zona clara: ISTs e Preservativos */
+.light-section {
+  background: var(--bg-light);
+  color: var(--ink);
+  padding: 46px 0 56px;
+  background-image: radial-gradient(rgba(15, 17, 21, 0.08) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.light-block {
+  margin-bottom: 40px;
+}
+
+.light-block:last-child {
+  margin-bottom: 0;
+}
+
+.light-heading {
+  font-size: clamp(1.35rem, 2.3vw, 1.7rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+
+.ist-card {
+  background: var(--surface-light);
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.ist-card h3 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.ist-card ul {
+  list-style: disc;
+  padding-left: 16px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: #262b35;
+}
+
+.steps-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.step-box {
+  background: var(--surface-light);
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 14px 12px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.step-number {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  line-height: 1;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.step-box p {
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.32;
+  color: #1e232c;
+}
+
+/* Rodapé */
+footer {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  text-align: center;
+  padding: 18px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-top: 2px solid rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 980px) {
+  .steps-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tiktok-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .hero-grid,
+  .grid-3,
+  .tiktok-cards {
+    grid-template-columns: 1fr;
+  }
+  .mural-wrapper {
+    margin: 0 auto;
+  }
+  .steps-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
