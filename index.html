@@ -130,8 +130,8 @@
             </div>
             <div class="photo-strip">
               <div class="photo-slot">Roda de conversa</div>
-              <div class="photo-slot">Cartões de dúvida</div>
-              <div class="photo-slot">Turma participando</div>
+              <div class="photo-slot">Mural de dúvida</div>
+              <div class="photo-slot">Conversas Privadas</div>
             </div>
             <span class="mini-sticker sticker-oficina-1-bottom mono">VER ROTEIRO</span>
           </article>
@@ -164,7 +164,7 @@
             <div class="photo-strip">
               <div class="photo-slot">Análise de vídeos</div>
               <div class="photo-slot">Debate em sala</div>
-              <div class="photo-slot">Fontes confiáveis</div>
+              <div class="photo-slot">Fontes confiáveis com uso do SUS</div>
             </div>
           </article>
         </div>
@@ -195,7 +195,7 @@
             <ul>
               <li>Lave a região genital externa com água e sabonete suave, sem excessos.</li>
               <li>Evite duchas internas e produtos perfumados que alteram a proteção natural.</li>
-              <li>Prefira roupas íntimas de algodão e troque roupas molhadas após treino ou banho.</li>
+              <li>Prefira roupas íntimas de algodão e troque roupas molhadas após treino ou banho, nunca repetir roupa íntima.</li>
             </ul>
           </article>
 
@@ -222,7 +222,7 @@
               <h3>Preservativos Interno e Externo</h3>
               <ul>
                 <li>Protegem contra a maioria das ISTs e gravidez não planejada.</li>
-                <li>Disponíveis gratuitamente em unidades de saúde e escolas.</li>
+                <li>Disponíveis gratuitamente em unidades de saúde e escolas e estações de metro.</li>
                 <li>Use lubrificante à base d'água ou silicone e nunca sobreponha dois preservativos.</li>
               </ul>
             </article>
@@ -242,6 +242,7 @@
                 <li>PrEP atua antes da exposição e PEP deve ser iniciada o quanto antes (até 72h).</li>
                 <li>Muitas ISTs têm cura e o acompanhamento adequado controla infecções crônicas.</li>
                 <li>Seguir o tratamento até o fim e orientar parcerias evita reinfecção.</li>
+                <li>Os testes rápidos do PEP e o PreP são distribuídos de forma gratuita nas unidades de saúde e encontrados na rede de metro.</li>
               </ul>
             </article>
           </div>
@@ -321,7 +322,7 @@
                   id="qaPergunta"
                   name="pergunta"
                   rows="4"
-                  placeholder="Escreva sua dúvida sem colocar nome completo, RG ou dados pessoais..."
+                  placeholder="sua dúvidas"
                   required
                 ></textarea>
               </div>
@@ -332,10 +333,6 @@
                   <label class="qa-radio-pill">
                     <input type="radio" name="canal" value="email" checked />
                     <span>E-mail</span>
-                  </label>
-                  <label class="qa-radio-pill">
-                    <input type="radio" name="canal" value="numero" />
-                    <span>Número / WhatsApp</span>
                   </label>
                 </div>
               </fieldset>
@@ -351,20 +348,9 @@
                 />
               </div>
 
-              <div class="qa-field is-hidden" id="contatoNumeroBox">
-                <label for="qaNumero">Seu número com DDD (WhatsApp ou SMS)</label>
-                <input
-                  type="tel"
-                  id="qaNumero"
-                  name="numero"
-                  placeholder="(11) 99999-9999"
-                  autocomplete="tel"
-                />
-              </div>
-
               <label class="qa-checkbox">
                 <input type="checkbox" id="qaSigilo" required />
-                <span>Entendo que o envio é anônimo e meu contato será usado apenas para responder esta dúvida.</span>
+                <span>Entendo que o envio é anônimo e será usado apenas para responder esta dúvida.</span>
               </label>
 
               <button type="submit" class="btn-pill btn-green qa-submit">Enviar pergunta com sigilo</button>
@@ -396,7 +382,7 @@
                 <details class="qa-item">
                   <summary>Como funciona o envio anônimo por e-mail ou número?</summary>
                   <p>
-                    Você não precisa preencher nome ou turma. Ao enviar, a dúvida entra na fila de resposta pela equipe do Entre Nós, que envia a orientação pelo canal escolhido (e-mail ou número com DDD).
+                    Você não precisa preencher nome ou outro tipo de dado pessaol. Ao enviar, a dúvida entra na fila de resposta pela equipe do Entre Nós e os profissionais de saúde, que envia a orientação pelo canal escolhido (e-mail ou número).
                   </p>
                 </details>
               </div>
@@ -425,18 +411,18 @@
           badge: 'MISSÃO & LINGUAGEM',
           titulo: 'Informação acessível, acolhedora e sem julgamento',
           texto:
-            'Traduzimos temas de saúde sexual e reprodutiva para uma linguagem direta e próxima da realidade estudantil, combatendo boatos e estigmas que afastam os jovens do cuidado.',
+            'Traremos temas de saúde sexual e reprodutiva para uma linguagem direta e próxima da realidade estudantil, combatendo boatos e estigmas que afastam os jovens do cuidado.',
           pontos: [
-            'Explicações claras sem termos difíceis ou tom moralista.',
-            'Foco em prevenção combinada, consentimento e autocuidado.',
-            'Respeito às diferentes vivências, ritmos e dúvidas de cada turma.'
+            'Explicações claras sem termos difíceis ou tom divertido e sem julgamento.',
+            'Foco em prevenção combinada, consentimento e autocuidado, autoconhecimento.',
+            'Respeito às diferentes vivências,sexualidades ritmos e dúvidas de cada turma.'
           ]
         },
         atuacao: {
           badge: 'ATUAÇÃO NAS ESCOLAS',
           titulo: 'Rodas participativas, dinâmicas e escuta ativa',
           texto:
-            'Realizamos oficinas em parceria com escolas e equipes pedagógicas, combinando cartões anônimos de dúvidas, práticas com modelos e leitura crítica de conteúdos.',
+            'Realizamos oficinas em parceria com escolas e equipes pedagógicase o gremio estudantil, combinando cartões anônimos de dúvidas mural de duvidas, práticas com modelos e leitura crítica de conteúdos.',
           pontos: [
             'Perguntas anônimas em papel ou formulário para reduzir vergonha.',
             'Demonstração prática de uso e descarte de preservativos.',
@@ -450,7 +436,7 @@
             'Garantimos anonimato nas perguntas enviadas pelo site e orientamos estudantes sobre quando e onde buscar acolhimento sigiloso, testagem e atendimento profissional.',
           pontos: [
             'Sem exigência de nome completo, série ou documento no formulário.',
-            'Canal de retorno escolhido por você: e-mail ou número com DDD.',
+            'Canal de retorno escolhido por você: e-mail.',
             'Indicação clara de sinais que pedem avaliação de saúde ou apoio.'
           ]
         }
@@ -488,7 +474,7 @@
       const oficinasData = {
         '01': {
           titulo: 'Oficina #01 — Mito ou Verdade na Roda',
-          duracao: 'Duração sugerida: 50 min',
+          duracao: 'Duração sugerida: 20 min',
           resumo: 'Cartões anônimos levantam dúvidas reais da turma e abrem diálogo mediado com regras de respeito.',
           dica: 'Dica prática: comece recolhendo os cartões por escrito para que ninguém precise se expor em voz alta.'
         },
@@ -723,6 +709,18 @@
 
       atualizarCanal();
     })();
+  </script>
+ 
+ <!--VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
   </script>
 
 </body>
